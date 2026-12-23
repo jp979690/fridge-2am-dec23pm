@@ -20,3 +20,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-23 pm: ran it; under the 100 cap, fridge-light detail stays.
